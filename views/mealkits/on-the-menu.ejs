@@ -1,0 +1,19 @@
+<div class="container py-5">
+    <div class="row mb-4">
+        <div class="col">
+            <h1 class="display-4 text-center">This Week's Menu</h1>
+            <p class="lead text-center text-muted">Discover our delicious selection of chef-designed meal kits</p>
+        </div>
+    </div>
+
+    <% categorizedMealKits.forEach(function(category) { %>
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="border-bottom pb-2 mb-4"><%= category.categoryName %></h2>
+            </div>
+            <% category.mealKits.forEach(function(meal) { %>
+                <%- include('./partials/mealkit', {meal: meal}) %>
+            <% }); %>
+        </div>
+    <% }); %>
+</div>

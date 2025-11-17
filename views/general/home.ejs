@@ -1,0 +1,72 @@
+<!-- Hero Section -->
+<section class="hero-section bg-primary text-white py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">Delicious Meals Delivered to Your Door</h1>
+                <p class="lead mb-4">Cook restaurant-quality food at home with our chef-designed recipes and pre-portioned ingredients.</p>
+                <a href="/sign-up" class="btn btn-light btn-lg">Get Started</a>
+            </div>
+            <div class="col-lg-6">
+                <img src="/images/hero-image.jpg" alt="Delicious meal" class="img-fluid rounded shadow">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-5">
+    <div class="container">
+        <div class="row text-center mb-5">
+            <div class="col">
+                <h2 class="display-5">How It Works</h2>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-3 text-center">
+                <div class="feature-icon bg-primary rounded-circle text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                    <i class="fas fa-clipboard-list fa-2x"></i>
+                </div>
+                <h4>Choose Your Meals</h4>
+                <p>Select from our weekly rotating menu of delicious recipes</p>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="feature-icon bg-primary rounded-circle text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                    <i class="fas fa-truck fa-2x"></i>
+                </div>
+                <h4>We Deliver</h4>
+                <p>Get fresh, pre-portioned ingredients delivered to your door</p>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="feature-icon bg-primary rounded-circle text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                    <i class="fas fa-utensils fa-2x"></i>
+                </div>
+                <h4>Cook & Enjoy</h4>
+                <p>Follow easy recipes and create amazing meals in minutes</p>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="feature-icon bg-primary rounded-circle text-white d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
+                    <i class="fas fa-recycle fa-2x"></i>
+                </div>
+                <h4>Recycle</h4>
+                <p>We use sustainable packaging that's easy to recycle</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Meal Kits -->
+<section class="bg-light py-5">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col">
+                <h2 class="display-5 text-center">Featured Meal Kits</h2>
+            </div>
+        </div>
+        <div class="row">
+            <% featuredMealKits.forEach(function(meal) { %>
+                <%- include('./partials/mealkit', {meal: meal}) %>
+            <% }); %>
+        </div>
+    </div>
+</section>
